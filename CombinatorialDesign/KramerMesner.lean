@@ -229,11 +229,11 @@ Let G be a permutation group acting on a set X of v points. Let T₁, T₂, ...,
 of t-subsets of X under G, and let K₁, K₂, ..., Kₙ be the orbits of k-subsets of X under G.
 
 Define the **Kramer-Mesner matrix** KMat = (aᵢⱼ) where:
-  aᵢⱼ = |{K ∈ Kⱼ : T ⊆ K}|
-for any fixed representative T ∈ Tᵢ (this value is independent of the choice of representative).
+  aᵢⱼ = |{K ∈ Kᵢ : T ⊆ K}|
+for any fixed representative T ∈ Tⱼ (this value is independent of the choice of representative).
 
 Then a G-invariant t-(v, k, λ) design exists if and only if there exists a non-negative integer
-solution x = (x₁, x₂, ..., xₙ)ᵀ to the system:
+solution x = (x₁, x₂, ..., xₙ) to the system:
   x * KMat = λ1
 where 1 is the all-ones vector.
 -/
